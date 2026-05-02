@@ -1,0 +1,31 @@
+﻿@model List<StudentDetailsMVC.Models.Student>
+@{
+    ViewBag.Title = "ListStudent";
+}
+
+<h2>ListStudent</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>Student Id</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Email</th>
+            <th>Enrollment Date</th>
+        </tr>
+    </thead>
+    @foreach (var item in Model)
+    {
+       <tr>
+           <td>item.StudentId</td>
+           <td>item.Name</td>
+           <td>item.Age</td>
+           <td>item.Email</td>
+           <td>item.EnrollmentDate</td>
+       </tr>
+    }
+    <tbody>
+    </tbody>
+</table>
+
